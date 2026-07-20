@@ -1,0 +1,9 @@
+target/
+frontend/node_modules/
+frontend/dist/
+data/
+*.mv.db
+.idea/
+*.log
+*.tsbuildinfo
+frontend/*-browser.png
